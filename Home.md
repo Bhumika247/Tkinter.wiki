@@ -15,8 +15,8 @@ import tkinter as tk  #importing the Tkinter library
 <br>lbl1.pack() #pack() will keep the position of the widget block in the order the widget is packed 
 
 <br>def huhu():  #creating a function for command of button
-<br>  lbl2 = tk.Label(text="Good Afternoon")  #the label to display when button is clicked
-<br>  lbl2.pack() #packing the label once button is clicked
+<br>&nbsp;&nbsp;lbl2 = tk.Label(text="Good Afternoon")  #the label to display when button is clicked
+<br>&nbsp;&nbsp;lbl2.pack() #packing the label once button is clicked
 
 <br>btn1 = tk.Button(text="click me",command=huhu)  # creating a button widget
 <br>btn1.pack()  #packing the label widget
